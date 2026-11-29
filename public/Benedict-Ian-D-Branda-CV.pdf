@@ -1,0 +1,176 @@
+%PDF-1.4
+%CVGEN
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 7320 >>
+stream
+0.080 0.130 0.190 rg 0 739.89 595.28 102 re f
+0.790 0.390 0.250 rg 0 739.89 595.28 3 re f
+0.980 0.980 0.970 rg BT /F2 24 Tf 1 0 0 1 44.00 793.89 Tm (Benedict Ian D. Branda) Tj ET
+0.790 0.390 0.250 rg BT /F2 10 Tf 1 0 0 1 44.00 772.89 Tm (SOFTWARE DEVELOPMENT ENGINEER IN TEST) Tj ET
+0.980 0.980 0.970 rg BT /F1 8.5 Tf 1 0 0 1 44.00 753.89 Tm (benedictbranda@gmail.com  |  09217364583  |  Quezon City) Tj ET
+0.790 0.390 0.250 rg BT /F2 9.2 Tf 1 0 0 1 44.00 717.89 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.830 0.850 0.860 RG 0.7 w 44 712.89 m 551.28 712.89 l S
+0.360 0.410 0.450 rg BT /F1 9 Tf 1 0 0 1 44.00 697.89 Tm (I am a Software Development Engineer in Test specializing in the design and implementation of automation) Tj ET
+0.360 0.410 0.450 rg BT /F1 9 Tf 1 0 0 1 44.00 685.89 Tm (frameworks for web applications and APIs. Experienced with Playwright, JavaScript, Selenium WebDriver, Java,) Tj ET
+0.360 0.410 0.450 rg BT /F1 9 Tf 1 0 0 1 44.00 673.89 Tm (Nightwatch.js, and Rapise. Builds reusable test components, integrates automated testing into CI/CD pipelines) Tj ET
+0.360 0.410 0.450 rg BT /F1 9 Tf 1 0 0 1 44.00 661.89 Tm (using GitHub Actions and Azure DevOps, and develops dashboards for test execution visibility and test) Tj ET
+0.360 0.410 0.450 rg BT /F1 9 Tf 1 0 0 1 44.00 649.89 Tm (management. Acts as an Automation Testing Subject Matter Expert, supports cross-functional teams, and applies) Tj ET
+0.360 0.410 0.450 rg BT /F1 9 Tf 1 0 0 1 44.00 637.89 Tm (Generative AI to improve manual and automated quality assurance workflows.) Tj ET
+0.790 0.390 0.250 rg BT /F2 9.2 Tf 1 0 0 1 44.00 623.89 Tm (TECHNICAL SKILLS) Tj ET
+0.830 0.850 0.860 RG 0.7 w 44 618.89 m 551.28 618.89 l S
+0.120 0.170 0.220 rg BT /F2 8.4 Tf 1 0 0 1 44.00 603.89 Tm (Web & Automation) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 44.00 591.89 Tm (HTML | CSS | XPath | Selenium WebDriver | Playwright |) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 44.00 581.89 Tm (Nightwatch.js | Rapise | Cucumber) Tj ET
+0.120 0.170 0.220 rg BT /F2 8.4 Tf 1 0 0 1 309.64 603.89 Tm (Languages) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 309.64 591.89 Tm (JavaScript | Java | Python | TypeScript | C | C++) Tj ET
+0.120 0.170 0.220 rg BT /F2 8.4 Tf 1 0 0 1 44.00 561.89 Tm (API Testing & Integration) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 44.00 549.89 Tm (REST | SOAP | Postman | Rest Assured | REST APIs | JSON) Tj ET
+0.120 0.170 0.220 rg BT /F2 8.4 Tf 1 0 0 1 309.64 561.89 Tm (CI/CD & DevOps) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 309.64 549.89 Tm (CI/CD Integration | Git | GitHub Actions | Azure DevOps |) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 309.64 539.89 Tm (Azure CI/CD) Tj ET
+0.120 0.170 0.220 rg BT /F2 8.4 Tf 1 0 0 1 44.00 519.89 Tm (Data & Workflow) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 44.00 507.89 Tm (SQL | Jira | React | Express | Test automation dashboards) Tj ET
+0.120 0.170 0.220 rg BT /F2 8.4 Tf 1 0 0 1 309.64 519.89 Tm (AI in QA) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 309.64 507.89 Tm (Generative AI | AI-assisted test case generation | Test) Tj ET
+0.360 0.410 0.450 rg BT /F1 8 Tf 1 0 0 1 309.64 497.89 Tm (script generation | Automated test healing) Tj ET
+0.790 0.390 0.250 rg BT /F2 9.2 Tf 1 0 0 1 44.00 477.89 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.830 0.850 0.860 RG 0.7 w 44 472.89 m 551.28 472.89 l S
+0.120 0.170 0.220 rg BT /F2 10.2 Tf 1 0 0 1 44.00 457.89 Tm (Software Development Engineer in Test) Tj ET
+0.360 0.410 0.450 rg BT /F3 8.2 Tf 1 0 0 1 44.00 444.89 Tm (Vertere Global Solutions, Inc. | September 2026 - Present) Tj ET
+0.790 0.390 0.250 rg 45 432.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 430.89 Tm (Spearheaded the implementation of Playwright-based automation frameworks for UI and API testing.) Tj ET
+0.790 0.390 0.250 rg 45 418.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 416.89 Tm (Led AI-assisted Quality Assurance initiatives, using Generative AI to improve manual and automated testing) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 405.89 Tm (workflows.) Tj ET
+0.790 0.390 0.250 rg 45 393.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 391.89 Tm (Designed and developed specialized AI agents for manual test case generation, automated test script creation, and) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 380.89 Tm (automated test healing.) Tj ET
+0.790 0.390 0.250 rg 45 368.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 366.89 Tm (Developed integrations with Azure DevOps to automate test case creation and improve test management efficiency.) Tj ET
+0.790 0.390 0.250 rg 45 354.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 352.89 Tm (Designed and implemented GitHub Actions workflows, including scheduled test executions and reusable composite) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 341.89 Tm (actions.) Tj ET
+0.790 0.390 0.250 rg 45 329.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 327.89 Tm (Developed a test automation dashboard to monitor, track, and report execution results and overall test coverage.) Tj ET
+0.120 0.170 0.220 rg BT /F2 10.2 Tf 1 0 0 1 44.00 305.89 Tm (QA Automation Engineer II) Tj ET
+0.360 0.410 0.450 rg BT /F3 8.2 Tf 1 0 0 1 44.00 292.89 Tm (Arch Global Services \(Philippines\) Inc. | October 2024 - September 2025) Tj ET
+0.790 0.390 0.250 rg 45 280.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 278.89 Tm (Served as an Automation Testing Subject Matter Expert, providing technical guidance and support across multiple) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 267.89 Tm (teams.) Tj ET
+0.790 0.390 0.250 rg 45 255.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 253.89 Tm (Supported teams in developing, implementing, and improving automation frameworks using Java, Selenium WebDriver,) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 242.89 Tm (and Cucumber.) Tj ET
+0.790 0.390 0.250 rg 45 230.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 228.89 Tm (Configured and maintained GitHub Actions CI/CD pipelines to automate test execution and improve testing efficiency.) Tj ET
+0.790 0.390 0.250 rg 45 216.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 214.89 Tm (Enhanced existing frameworks by building reusable methods, utilities, and test components.) Tj ET
+0.790 0.390 0.250 rg 45 202.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 200.89 Tm (Performed API testing with Postman and Rest Assured to validate API functionality and reliability.) Tj ET
+0.790 0.390 0.250 rg 45 188.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 186.89 Tm (Designed, developed, and maintained automated web application tests using Java and Selenium WebDriver.) Tj ET
+0.790 0.390 0.250 rg 45 174.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 172.89 Tm (Reviewed user stories and acceptance criteria to identify test scenarios, define coverage, and validate) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 161.89 Tm (requirements.) Tj ET
+0.830 0.850 0.860 RG 0.7 w 44 40.00 m 551.28 40.00 l S
+0.360 0.410 0.450 rg BT /F1 7 Tf 1 0 0 1 44.00 26.00 Tm (Benedict Ian D. Branda  |  CURRICULUM VITAE) Tj ET
+0.360 0.410 0.450 rg BT /F1 7 Tf 1 0 0 1 495.28 26.00 Tm (PAGE 1 OF 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4839 >>
+stream
+0.080 0.130 0.190 rg 0 739.89 595.28 102 re f
+0.790 0.390 0.250 rg 0 739.89 595.28 3 re f
+0.980 0.980 0.970 rg BT /F2 24 Tf 1 0 0 1 44.00 793.89 Tm (Benedict Ian D. Branda) Tj ET
+0.790 0.390 0.250 rg BT /F2 10 Tf 1 0 0 1 44.00 772.89 Tm (SOFTWARE DEVELOPMENT ENGINEER IN TEST) Tj ET
+0.980 0.980 0.970 rg BT /F1 8.5 Tf 1 0 0 1 44.00 753.89 Tm (benedictbranda@gmail.com  |  09217364583  |  Quezon City) Tj ET
+0.790 0.390 0.250 rg BT /F2 9.2 Tf 1 0 0 1 44.00 717.89 Tm (PROFESSIONAL EXPERIENCE - CONTINUED) Tj ET
+0.830 0.850 0.860 RG 0.7 w 44 712.89 m 551.28 712.89 l S
+0.120 0.170 0.220 rg BT /F2 10.2 Tf 1 0 0 1 44.00 697.89 Tm (Test Automation Engineer) Tj ET
+0.360 0.410 0.450 rg BT /F3 8.2 Tf 1 0 0 1 44.00 684.89 Tm (Deltek | October 2021 - October 2024) Tj ET
+0.790 0.390 0.250 rg 45 672.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 670.89 Tm (Developed and maintained automated test scripts using JavaScript and Selenium WebDriver with Nightwatch.js and) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 659.89 Tm (Rapise.) Tj ET
+0.790 0.390 0.250 rg 45 647.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 645.89 Tm (Implemented REST API integrations to support automated test creation and test data management.) Tj ET
+0.790 0.390 0.250 rg 45 633.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 631.89 Tm (Integrated and executed automated test suites through Azure CI/CD pipelines.) Tj ET
+0.790 0.390 0.250 rg 45 619.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 617.89 Tm (Contributed to an automation dashboard built with React and Express to improve visibility into test execution and) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 606.89 Tm (results.) Tj ET
+0.790 0.390 0.250 rg 45 594.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 592.89 Tm (Collaborated with developers and manual QA engineers to identify testing requirements, resolve issues, and improve) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 581.89 Tm (software quality.) Tj ET
+0.790 0.390 0.250 rg 45 569.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 567.89 Tm (Pioneered the adoption and implementation of the Rapise automation framework, establishing reusable automation) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 556.89 Tm (capabilities.) Tj ET
+0.790 0.390 0.250 rg 45 544.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 542.89 Tm (Designed and developed automated regression suites to improve testing efficiency and release confidence.) Tj ET
+0.790 0.390 0.250 rg 45 530.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 528.89 Tm (Evaluated application features and test scenarios to identify suitable automation opportunities while recognizing) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 517.89 Tm (cases where manual testing was more effective.) Tj ET
+0.120 0.170 0.220 rg BT /F2 10.2 Tf 1 0 0 1 44.00 495.89 Tm (Firmware Engineer) Tj ET
+0.360 0.410 0.450 rg BT /F3 8.2 Tf 1 0 0 1 44.00 482.89 Tm (NTEK Systems Inc. | 1 year 4 months) Tj ET
+0.790 0.390 0.250 rg 45 470.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 468.89 Tm (Worked on embedded systems development using Python and C.) Tj ET
+0.790 0.390 0.250 rg 45 456.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 454.89 Tm (Implemented communication between hardware devices and web servers using REST APIs and JSON.) Tj ET
+0.790 0.390 0.250 rg 45 442.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 440.89 Tm (Designed diagrams for hardware devices and tested APIs using Postman.) Tj ET
+0.790 0.390 0.250 rg 45 428.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 426.89 Tm (Developed C and C++ firmware for microcontrollers, emphasizing reliability, maintainability, and clean integration.) Tj ET
+0.790 0.390 0.250 rg 45 414.89 3 3 re f
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 412.89 Tm (Led firmware architecture for embedded systems, aligning designs with hardware constraints and product) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.4 Tf 1 0 0 1 54.00 401.89 Tm (requirements.) Tj ET
+0.790 0.390 0.250 rg BT /F2 9.2 Tf 1 0 0 1 44.00 379.89 Tm (EDUCATION) Tj ET
+0.830 0.850 0.860 RG 0.7 w 44 374.89 m 551.28 374.89 l S
+0.120 0.170 0.220 rg BT /F2 10 Tf 1 0 0 1 44.00 359.89 Tm (Bachelor of Science in Computer Engineering) Tj ET
+0.360 0.410 0.450 rg BT /F1 8.5 Tf 1 0 0 1 44.00 345.89 Tm (Eulogio Amang Rodriguez Institute of Science and Technology \(EARIST\)) Tj ET
+0.360 0.410 0.450 rg BT /F3 8.5 Tf 1 0 0 1 44.00 333.89 Tm (2014 - 2020) Tj ET
+0.830 0.850 0.860 RG 0.7 w 44 40.00 m 551.28 40.00 l S
+0.360 0.410 0.450 rg BT /F1 7 Tf 1 0 0 1 44.00 26.00 Tm (Benedict Ian D. Branda  |  CURRICULUM VITAE) Tj ET
+0.360 0.410 0.450 rg BT /F1 7 Tf 1 0 0 1 495.28 26.00 Tm (PAGE 2 OF 2) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Title (Benedict Ian D. Branda - CV) /Author (Benedict Ian D. Branda) /Subject (Software Development Engineer in Test) >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000016 00000 n 
+0000000065 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000351 00000 n 
+0000000503 00000 n 
+0000007875 00000 n 
+0000008027 00000 n 
+0000012918 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
+startxref
+13059
+%%EOF

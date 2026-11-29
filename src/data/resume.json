@@ -1,0 +1,108 @@
+{
+  "name": "Benedict Ian D. Branda",
+  "title": "Software Development Engineer in Test",
+  "profileImage": "/profile.jpg",
+  "contact": {
+    "name": "Benedict Ian D. Branda",
+    "phone": "09695656294",
+    "email": "benedictbranda@gmail.com",
+    "location": "Quezon City",
+    "linkedin": "https://www.linkedin.com/in/benedict-ian-branda-0b8615184/",
+    "github": "https://github.com/bmdctbrnd"
+  },
+  "education": {
+    "school": "Eulogio Amang Rodriguez Institute of Science and Technology (EARIST)",
+    "degree": "Bachelor of Science in Computer Engineering",
+    "years": "2014 - 2020"
+  },
+  "summary": "I am a Software Development Engineer in Test specializing in the design and implementation of automation frameworks for web applications and APIs. Experienced with Playwright, JavaScript, Selenium WebDriver, Java, Nightwatch.js, and Rapise. Builds reusable test components, integrates automated testing into CI/CD pipelines using GitHub Actions and Azure DevOps, and develops dashboards for test execution visibility and test management. Acts as an Automation Testing Subject Matter Expert, supports cross-functional teams, and applies Generative AI to improve manual and automated quality assurance workflows.",
+  "skills": [
+    {
+      "name": "Web & Automation",
+      "items": ["HTML", "CSS", "XPath", "Selenium WebDriver", "Playwright", "Nightwatch.js", "Rapise", "Cucumber"]
+    },
+    {
+      "name": "Languages",
+      "items": ["JavaScript", "Java", "Python", "TypeScript", "C", "C++"]
+    },
+    {
+      "name": "API Testing & Integration",
+      "items": ["REST", "SOAP", "Postman", "Rest Assured", "REST APIs", "JSON"]
+    },
+    {
+      "name": "CI/CD & DevOps",
+      "items": ["CI/CD Integration", "Git", "GitHub Actions", "Azure DevOps", "Azure CI/CD"]
+    },
+    {
+      "name": "Data & Workflow",
+      "items": ["SQL", "Jira", "React", "Express", "Test automation dashboards"]
+    },
+    {
+      "name": "AI in QA",
+      "items": [
+        "Generative AI",
+        "Test cases generation",
+        "AI-assisted test case generation",
+        "Test script generation",
+        "Automated test healing"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Development Engineer in Test",
+      "employer": "Vertere Global Solutions, Inc.",
+      "tenure": "September 2026 - Present",
+      "responsibilities": [
+        "Spearheaded the implementation of Playwright-based automation frameworks for UI and API testing.",
+        "Led AI-assisted Quality Assurance initiatives, using Generative AI to improve manual and automated testing workflows.",
+        "Designed and developed specialized AI agents for manual test case generation, automated test script creation, and automated test healing.",
+        "Developed integrations with Azure DevOps to automate test case creation and improve test management efficiency.",
+        "Designed and implemented GitHub Actions workflows, including scheduled test executions and reusable composite actions.",
+        "Developed a test automation dashboard to monitor, track, and report execution results and overall test coverage."
+      ]
+    },
+    {
+      "title": "QA Automation Engineer II",
+      "employer": "Arch Global Services (Philippines) Inc.",
+      "tenure": "October 2024 - September 2025",
+      "responsibilities": [
+        "Served as an Automation Testing Subject Matter Expert, providing technical guidance and support across multiple teams.",
+        "Supported teams in developing, implementing, and improving automation frameworks using Java, Selenium WebDriver, and Cucumber.",
+        "Configured and maintained GitHub Actions CI/CD pipelines to automate test execution and improve testing efficiency.",
+        "Enhanced existing frameworks by building reusable methods, utilities, and test components.",
+        "Performed API testing with Postman and Rest Assured to validate API functionality and reliability.",
+        "Designed, developed, and maintained automated web application tests using Java and Selenium WebDriver.",
+        "Reviewed user stories and acceptance criteria to identify test scenarios, define coverage, and validate requirements."
+      ]
+    },
+    {
+      "title": "Test Automation Engineer",
+      "employer": "Deltek",
+      "tenure": "October 2021 - October 2024",
+      "responsibilities": [
+        "Developed and maintained automated test scripts using JavaScript and Selenium WebDriver with Nightwatch.js and Rapise.",
+        "Implemented REST API integrations to support automated test creation and test data management.",
+        "Integrated and executed automated test suites through Azure CI/CD pipelines.",
+        "Contributed to an automation dashboard built with React and Express to improve visibility into test execution and results.",
+        "Collaborated with developers and manual QA engineers to identify testing requirements, resolve issues, and improve software quality.",
+        "Pioneered the adoption and implementation of the Rapise automation framework, establishing reusable automation capabilities.",
+        "Designed and developed automated regression suites to improve testing efficiency and release confidence.",
+        "Evaluated application features and test scenarios to identify suitable automation opportunities while recognizing cases where manual testing was more effective."
+      ]
+    },
+    {
+      "title": "Firmware Engineer",
+      "employer": "NTEK Systems Inc.",
+      "tenure": "July 2020 - October 2021",
+      "responsibilities": [
+        "Worked on embedded systems development using Python and C.",
+        "Implemented communication between hardware devices and web servers using REST APIs and JSON.",
+        "Designed diagrams for hardware devices and tested APIs using Postman.",
+        "Developed C and C++ firmware for microcontrollers, emphasizing reliability, maintainability, and clean integration.",
+        "Led firmware architecture for embedded systems, aligning designs with hardware constraints and product requirements."
+      ]
+    }
+  ],
+  "contactNote": "Open to opportunities in quality engineering and test automation."
+}
